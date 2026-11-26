@@ -1,12 +1,12 @@
 # Hey, I'm Sanchit!
 
-I'm a **Software Engineering Specialist at Dassault Systèmes** with 7+ years of experience designing and building scalable full-stack applications, distributed backend systems, and AI-powered solutions, with **1.3k+ GitHub stars** and **700+ GitHub contributions** over the past year
+I'm a **Senior Full Stack AI Engineer at Optum (a UnitedHealth Group company)** with 7+ years of experience designing and building scalable full-stack applications, distributed backend systems, and AI-powered solutions. My technical expertise spans **React, Next.js, Node.js, JavaScript, Retrieval-Augmented Generation (RAG), vector databases, local LLMs, and agentic AI systems**.
 
+Previously, I worked as a **Software Engineering Specialist at Dassault Systèmes**, building enterprise-grade software solutions and contributing to full-stack engineering initiatives.
 
-My interests span modern web development and AI engineering, with a focus on React, Next.js, Node.js, Retrieval-Augmented Generation (RAG), vector databases, local LLMs, and agentic AI systems. I enjoy building production-inspired projects that combine solid software engineering principles with practical AI application
+Beyond my professional experience, I'm an open-source contributor with **1.3K+ GitHub stars and 700+ GitHub contributions over the past year**. My journey also includes being a **Google Scholarship recipient**, participating in hackathons and innovation challenges, and publishing applications on the **Google Play Store**. I've also shared my technical knowledge through articles that have collectively received **1M+ reads**.
 
-Outside of work, I enjoy exploring system design, contributing to open source, and sharing what I learn through projects and technical content 
-
+Outside of work, I'm passionate about exploring system design, building AI-powered applications, contributing to open source, mentoring developers, and sharing practical engineering knowledge through projects and technical content.
 
 ## Technical Skills
 
