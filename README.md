@@ -8,7 +8,7 @@ Beyond my professional experience, I'm an open-source contributor with **1.3K+ G
 
 Outside of work, I'm passionate about exploring system design, building AI-powered applications, contributing to open source, mentoring developers, and sharing practical engineering knowledge through projects and technical content.
 
-**Portfolio: https://sanchit0496.github.io/**
+**Portfolio: [https://sanchit0496.github.io](https://bysanchit.com/)/**
 
 ## Technical Skills
 
